@@ -1,9 +1,9 @@
-* Lider de Projeto (Scrum Master): Gustavo S. Rodrigues
+* **Lider de Projeto (Scrum Master):** Gustavo S. Rodrigues
 
-* Product Manager / Product Owner: Gustavo da Costa Cintra
+* **Product Manager / Product Owner:** Gustavo da Costa Cintra
 
-* Arquitetura/DevOps: Italo
+* **Arquitetura/DevOps**: Italo
 
-* Desenvolvimento: Arthur Parente / Arthur Sismene
+* **Desenvolvimento**: Arthur Parente / Arthur Sismene
 
-* Designer: Diogo Alves
+* **Designer**: Diogo Alves
