@@ -1,3 +1,7 @@
+## Sprint
+
+- Duração: 1 semana
+
 ## Daily
 
 - Quando: Todos os dias úteis às 22h
