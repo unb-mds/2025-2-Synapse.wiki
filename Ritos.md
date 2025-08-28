@@ -13,7 +13,7 @@
 ## Review
 
 - Quando: Sabádo 
-- Duração: 30h
+- Duração: 30min
 - Onde: Discord
 
 ## Retro
