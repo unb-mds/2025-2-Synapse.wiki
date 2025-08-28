@@ -4,9 +4,15 @@
 
 ## Daily
 
-- Quando: Todos os dias úteis às 22h
+- Quando: Segunda, Terça e Quinta às 22h
 - Duração: 15min
 - Onde: Discord
+
+---
+
+- Quando: Quarta e Sexta no período da Aula
+- Duração: 15min
+- Onde: Aula
 
 ## Planning
 
