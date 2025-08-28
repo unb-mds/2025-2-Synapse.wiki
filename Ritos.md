@@ -1,7 +1,7 @@
 ## Daily
 
 - Quando: Todos os dias úteis às 22h
-- Duração: 15 min
+- Duração: 15min
 - Onde: Discord
 
 ## Planning
