@@ -84,3 +84,105 @@
 * **Empolgação:** Fica empolgado quando um de seus investimentos apresenta um bom resultado.
 * **Satisfação:** Encontra satisfação e relaxamento nos momentos de lazer com os amigos.
 * **Responsabilidade:** Sente o peso de uma grande responsabilidade, tanto pelo seu trabalho na Caixa quanto pelo futuro de seus dois filhos.
+
+
+---
+
+# Persona: Renato Paiva
+
+## Características
+
+* **Nome:** Renato Paiva
+* **Idade:** 19 anos
+* **Naturalidade:** Brasília, DF
+* **Formação:** Graduando em Ciências da Computação
+* **Ocupação:** Estudante e desenvolvedor freelancer
+* **Localização Atual:** Samambaia Sul, DF
+* **Moradia:** Mora em um apartamento com dois amigos da faculdade
+
+---
+
+### Hobbies e Interesses
+
+* Treina Futevôlei aos finais de semana
+* Fanático por futebol
+* "Nerd da computação": realiza projetos como freelancer desde antes de entrar na faculdade
+
+---
+
+### Características Físicas e Pessoais
+
+* **Porte Físico:** Magro e alto
+* **Aparência:** Cabelo "sempre na régua", usa óculos de descanso e se veste de forma estilosa
+* **Personalidade:** Extrovertido
+* **Vida Pessoal:** Solteiro ("azar no amor, sorte no jogo"), aproveitando a vida e o futevôlei
+
+---
+
+## Dores
+
+* **Solidão:** Às vezes, se sente sozinho.
+* **Físico:** Tem dificuldade para engordar.
+* **Paixão Esportiva:** É torcedor do Vasco, o que gera frustrações.
+* **Gestão de Tempo:** Sente grande dificuldade de conciliar os projetos de freelance com as demandas da faculdade.
+* **Sobrecarga de Informação:** Como entusiasta de tecnologia e futebol, luta para filtrar o que é relevante em dois universos de notícias muito dinâmicos e de alto volume.
+* **Financeiro:** Perde muito dinheiro em apostas esportivas relacionadas ao seu time.
+
+---
+
+## Necessidades
+
+* **Equilíbrio (Vida Pessoal x Trabalho/Estudo):** Precisa de uma solução para se manter informado sem sacrificar seu tempo livre e hobbies, que são cruciais para seu bem-estar.
+* **Crescimento Profissional:** Necessita estar constantemente atualizado sobre novas tecnologias e tendências do mercado para se manter competitivo como freelancer.
+* **Conteúdo Curado e Relevante:** Busca uma fonte que entregue as notícias mais importantes sobre tecnologia e futebol, eliminando o ruído das redes sociais e de múltiplos sites.
+* **Eficiência e Agilidade:** Precisa de ferramentas que otimizem seu tempo, agregando e filtrando informações para que possa consumi-las rapidamente.
+* **Flexibilidade:** Sua rotina não é fixa, então precisa de soluções que se adaptem aos seus horários e que sejam acessíveis de qualquer lugar, como pelo celular entre as aulas.
+
+---
+
+## O que essa pessoa vê/ouve/é informada?
+
+### O que Vê:
+* **No ambiente:** O código em seu monitor, as salas de aula da faculdade, as quadras de futevôlei e o apartamento que divide com os amigos.
+* **No mercado:** Um fluxo interminável de notícias em blogs de tecnologia (TechCrunch, The Verge), portais de esporte (Globo Esporte, ESPN), Twitter/X, além de notificações de clientes no WhatsApp e e-mail.
+* **Com os outros:** Seus amigos enfrentando os mesmos desafios da vida universitária, mas, por vezes, com menos pressão de trabalho.
+
+### O que Ouve:
+* **Dos amigos:** "Bora fechar um futevôlei no sábado?", "A prova de Estrutura de Dados vai ser complicada", e discussões sobre as últimas rodadas do campeonato.
+* **Dos clientes:** "Preciso do projeto pronto até sexta", "Podemos fazer uma pequena alteração no escopo?".
+* **Dos professores:** "O prazo para a entrega do trabalho é na semana que vem".
+
+---
+
+## O que essa pessoa diz/faz?
+
+### Diz:
+* Conversa com paixão sobre as últimas tecnologias e sobre futebol.
+* Negocia prazos e requisitos de projetos com clientes.
+* Combina a "resenha" e os jogos de futevôlei com os amigos.
+
+### Faz:
+* Passa a maior parte do dia programando para a faculdade ou para os freelas.
+* Cuida da aparência ("cabelo na régua", "sempre estiloso").
+* Joga futevôlei rigorosamente nos fins de semana.
+* Assiste aos jogos do seu time.
+* Tenta constantemente equilibrar a vida social com as responsabilidades acadêmicas e profissionais.
+
+---
+
+## O que essa pessoa pensa/sente?
+
+### Pensa:
+* "Como vou dar conta de entregar esse freela e estudar para a prova de cálculo?"
+* "Não posso perder as notícias sobre o lançamento daquela nova biblioteca de JavaScript."
+* "Preciso otimizar meu tempo para não ter que virar a noite codando de novo."
+* "Qual vai ser a escalação do meu time no domingo?"
+* "Qual vai ser o bilhete que vou fazer pra essa rodada do Brasileirão?"
+* "Por que eu não consigo achar ninguém?"
+
+### Sente:
+* **Pressão:** Constante com os prazos da faculdade e dos projetos de freelance.
+* **Confiança:** Em suas habilidades técnicas ("sorte no jogo").
+* **Ansiedade:** Para não ficar desatualizado tecnologicamente.
+* **Entusiasmo:** Com os jogos de futebol do fim de semana e as partidas de futevôlei.
+* **Frustração:** Quando perde tempo com tarefas manuais ou procurando informações que poderiam ser acessadas de forma mais simples.
