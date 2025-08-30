@@ -1,0 +1,1 @@
+Simplificar o consumo de notícias a ponto de tornar a experiência do NewsHub a mais rápida e focada do mercado, permitindo que qualquer usuário entenda os principais tópicos do seu interesse em menos de 5 minutos de uso diário.
