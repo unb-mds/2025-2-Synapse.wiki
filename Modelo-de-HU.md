@@ -1,7 +1,5 @@
 ### Modelo Padrão de História de Usuário
 
-A seguir, um exemplo que servirá como nosso padrão ouro para a escrita de HUs.
-
 > ### HU001.1 - Visualização e Filtragem de Notícias
 >
 > **Épico:** 001 - Consumo de Notícias
