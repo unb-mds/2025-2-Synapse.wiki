@@ -43,3 +43,24 @@
 > * **Dado que** um filtro ou busca não retorna nenhum resultado,
 >     **Quando** a lista de notícias é atualizada,
 >     **Então** o sistema deve exibir uma mensagem amigável, como "Nenhuma notícia encontrada para os seus critérios."
+> #### 4. Fluxo de Interação e Protótipo (Demonstração Visual)
+>
+> **Passo 1: Acesso à Tela Principal (Feed)**
+> A usuária faz login e é direcionada para a tela principal, que já exibe as notícias de acordo com suas preferências salvas. A interface é limpa e focada no conteúdo. 
+> *[INSERIR PRINT 1 AQUI]*
+> **Descrição da imagem:** Screenshot da tela principal do NewsHub, mostrando um feed de notícias em formato de cards, com filtros de categoria visíveis no topo ou em uma barra lateral. 
+>
+> **Passo 2: Aplicando um Filtro de Categoria**
+> Ana decide ler apenas sobre "Tecnologia". Ela clica no botão de filtro "Tecnologia". A lista de notícias se atualiza instantaneamente para refletir sua seleção. 
+> *[INSERIR PRINT 2 AQUI]*
+> **Descrição da imagem:** Mesma tela do passo 1, mas agora com o filtro "Tecnologia" ativo e a lista de notícias mostrando apenas artigos relacionados a essa categoria.
+>
+> **Passo 3: Utilizando a Busca por Palavra-Chave**
+> Em seguida, Ana quer saber especificamente sobre "Inteligência Artificial". Ela digita o termo na barra de busca e pressiona Enter. A lista é novamente refinada. 
+> *[INSERIR PRINT 3 AQUI]*
+> **Descrição da imagem:** A tela principal com o termo "Inteligência Artificial" na barra de busca e a lista de notícias mostrando apenas resultados que correspondem à pesquisa. 
+>
+> **Passo 4: Feedback de Carregamento e Resultados Vazios**
+> Durante a fração de segundo em que os filtros são aplicados, um ícone de carregamento garante a Ana que o sistema está trabalhando. Caso uma busca não encontre nada, uma mensagem clara é exibida no lugar da lista. 
+> *[INSERIR PRINT 4 AQUI]*
+> **Descrição da imagem:** Duas variações da tela. A primeira mostrando a área de conteúdo com um "loading spinner" centralizado.  A segunda mostrando a mesma área com uma mensagem "Nenhum resultado encontrado". 
