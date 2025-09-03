@@ -1,0 +1,1 @@
+Documento de Arquitetura do Software
