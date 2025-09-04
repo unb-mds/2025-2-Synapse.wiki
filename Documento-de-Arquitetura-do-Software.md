@@ -14,11 +14,11 @@ Este documento tem como finalidade servir como um guia para a equipe de desenvol
 
 A arquitetura aqui descrita abrange os seguintes componentes principais:
 
-- {tecnologias 1} 
-- {tecnologias 1} 
+- {componentes de alto nível1} 
+- {componentes de alto nível2} 
 - .
 - .
-- {tecnologias n}  
+- {componentes de alto níveln}  
 
 ### 1.3 Estilo Arquitetural
 O NewsHub seguirá uma arquitetura de [...].
