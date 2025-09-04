@@ -3,7 +3,7 @@
 
 **Data:** 06/09/2025  
 
-**Autores:** Arthur Parente, Arthur Sismente, Gustavo Cintra, Gustavo S. Rodrigues e Ítalo Alves.  
+**Autores:** Arthur Parente, Arthur Sismene, Gustavo Cintra, Gustavo S. Rodrigues e Ítalo Alves.  
 
 ## 1. Visão Geral  
 Este documento descreve a arquitetura de software para o projeto NewsHub. O objetivo principal deste sistema é [...].  
