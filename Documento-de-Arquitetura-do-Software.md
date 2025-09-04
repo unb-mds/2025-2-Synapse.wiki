@@ -51,7 +51,8 @@ Os Requisitos Não-Funcionais definem os critérios de qualidade do sistema.
 - Escabilidade:
   - ?
 
--Disponibildade: 
+-Disponibildade:  
+ 
   -?  
 
 - Segurança:
