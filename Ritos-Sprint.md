@@ -16,18 +16,18 @@
 
 ## Planning
 
-- Quando: Sabádo às 14h
+- Quando: Sabádo às 10h
 - Duração: 1h
 - Onde: Discord
 
 ## Review
 
-- Quando: Sabádo às 14h
+- Quando: Sabádo às 10h
 - Duração: 30min
 - Onde: Discord
 
 ## Retro
 
-- Quando: Sabádo às 14h
+- Quando: Sabádo às 10h
 - Duração: 15min
 - Onde: Discord
