@@ -10,7 +10,7 @@ Este documento descreve a arquitetura de software para o projeto NewsHub. O obje
 
 Este documento tem como finalidade servir como um guia para a equipe de desenvolvimento, garantindo que as decisões técnicas estejam alinhadas com os objetivos do negócio e os requisitos do projeto.  
 
-## 1.2 Escopo da Arquitetura  
+### 1.2 Escopo da Arquitetura  
 
 A arquitetura aqui descrita abrange os seguintes componentes principais:
 
@@ -20,7 +20,7 @@ A arquitetura aqui descrita abrange os seguintes componentes principais:
 - .
 - {tecnologias n}  
 
-## 1.3 Estilo Arquitetural
+### 1.3 Estilo Arquitetural
 O NewsHub seguirá uma arquitetura de [...].
 
 [Justificação da escolha de arquitetura ...].  
