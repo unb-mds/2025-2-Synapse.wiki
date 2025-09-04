@@ -49,10 +49,9 @@ Os Requisitos Não-Funcionais definem os critérios de qualidade do sistema.
   - A aplicação deve suportar [?nº de usuários?] usuários concorrentes sem degradação significativa da performance.  
 
 - Escabilidade:
-  - ?
+  - ?  
 
--Disponibildade:  
- 
+- Disponibildade:  
   -?  
 
 - Segurança:
