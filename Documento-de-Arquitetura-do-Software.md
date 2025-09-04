@@ -34,9 +34,11 @@ A organização dos arquivos e diretórios do projeto seguirá a estrutura abaix
 
 ### 2.2 Estrutura do FontEnd  
 
+
 ## 3. Stack de Tecnologias
 
 {tabela das tecnologias utiilizadas (Categoria, Tecnologias, Versão/Padrão e Justificativa da Escolha)}  
+
 
 ## 4. Requisitos não funcionais (RNFS)  
 
@@ -61,8 +63,10 @@ Os Requisitos Não-Funcionais definem os critérios de qualidade do sistema.
   - O código deve seguir os padrões de estilo definidos para a linguagem ?
   - A cobertura de testes unitários deve ser de no mínimo [quantos por cento%].
 
+
 ## 5. Contrato da API  
 ?  
+
 
 ## 6. Modelo de Dados  
 
@@ -79,14 +83,14 @@ O modelo de dados define a estrutura e o relacionamento entre as principais enti
 
 O diagrama abaixo ilustra o relacionamento entre as entidades do banco de dados.  
 
-[diagrama de Entidade-Relacionamento]
+[diagrama de Entidade-Relacionamento]  
+
 
 ## 7. Diagrama de Componentes  
 
 O Diagrama de Componentes descreve como os diferentes módulos do sistema estão organizados e como eles interagem entre si.  
 
 [Diagrama de Componentes]
-
 
 Este diagrama ilustra uma arquitetura web padrão de 3 camadas para o NewsHub
 
