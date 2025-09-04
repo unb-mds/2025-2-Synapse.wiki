@@ -1,1 +1,1 @@
-Documentação de Arquitetura do Software
+#Documentação de Arquitetura do Software: **News Hub**
