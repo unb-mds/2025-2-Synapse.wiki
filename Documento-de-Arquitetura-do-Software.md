@@ -52,7 +52,7 @@ Os Requisitos Não-Funcionais definem os critérios de qualidade do sistema.
   - ?  
 
 - Disponibildade:  
-  -?  
+  - ?  
 
 - Segurança:
   - Todas as senhas devem ser armazenadas utilizando um algoritmo(qual?).
