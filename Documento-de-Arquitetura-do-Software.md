@@ -65,8 +65,8 @@ Os Requisitos Não-Funcionais definem os critérios de qualidade do sistema.
   - Segurança da API?
 
 - Manutenibilidade: 
-  - O código deve seguir os padrões de estilo definidos para a linguagem ?
-  - A cobertura de testes unitários deve ser de no mínimo [quantos por cento%].
+> * O código seguirá os padrões de estilo PEP8 para Python e Prettier/ESLint para React.
+  - A lógica de negócio deve ser bem documentada e coberta por testes unitários (cobertura mínima de 75%).
 
 
 ## 5. Contrato da API  
