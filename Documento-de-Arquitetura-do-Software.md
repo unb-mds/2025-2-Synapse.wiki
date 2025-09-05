@@ -18,16 +18,17 @@ Este documento tem como finalidade servir como um guia para a equipe de desenvol
 
 A arquitetura aqui descrita abrange os seguintes componentes principais:
 
-- {componentes de alto nível1} 
-- {componentes de alto nível2} 
-- .
-- .
-- {componentes de alto níveln}  
+- **Aplicação Web (Frontend):** Interface do usuário desenvolvida em React.js, onde as notícias são exibidas e as interações ocorrem. 
+- **API de Backend:** Servidor desenvolvido em Flask (Python) que centraliza a lógica de negócio, autenticação e comunicação com outros serviços.
+- **Banco de Dados:** Sistema de persistência (PostgreSQL ou MySQL) para armazenar artigos, dados de usuários e suas interações.
+- **Sistema de Recomendação:** Módulo que processa os dados de interação para construir um perfil de interesse e personalizar o conteúdo.
+- **Módulo de IA:** Componente responsável por integrar com uma API de LLM (ex: OpenAI, Gemini) para gerar resumos e agrupar artigos.  
 
 ### 1.3 Estilo Arquitetural
-O NewsHub seguirá uma arquitetura de [...].
+A estrutura do NewsHub foi dividida em duas partes principais que trabalham juntas, mas são independentes. A primeira é a interface visual que você vê e usa no navegador (chamada de Frontend). A segunda é o "cérebro" do sistema, que cuida de toda a lógica, dos dados e das recomendações nos bastidores (o Backend). Essa separação ajuda a manter o projeto organizado e facilita futuras atualizações em cada parte sem afetar a outra.
 
-[Justificação da escolha de arquitetura ...].  
+A escolha por essa abordagem se justifica por ser a maneira mais eficiente de desenvolver uma plataforma completa e personalizada como o NewsHub. Manter a parte visual e a lógica de negócio separadas permite que as equipes trabalhem em paralelo, agilizando o desenvolvimento. Além disso, começar com um backend único, mas bem organizado internamente em módulos (como recomendação, notícias. 
+ 
 
 ## 2. Estrutura de Pastas
 A organização dos arquivos e diretórios do projeto seguirá a estrutura abaixo para garantir consistência e facilitar a localização de código e recursos.
@@ -79,9 +80,8 @@ O modelo de dados define a estrutura e o relacionamento entre as principais enti
 ### 6.1 Entidades Principais
 
 - **Usuário (User):** Representa um usuário do sistema. Contém informações como nome, email e senha ("algoritmo de segurança da senha").
-- [entidade e sua descrição]
-- [entidade e sua descrição]
-- [entidade e sua descrição]
+- **Interacao (Interaction):** Registra as ações de um usuário em um artigo (favoritar, salvar, etc.).
+- **Artigo (Article):** Armazena as notícias coletadas da API externa
 
 ### 6.2 Diagrama Entidade-Relacionamento (DER)  
 
