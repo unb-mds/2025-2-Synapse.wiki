@@ -42,7 +42,16 @@ A organização dos arquivos e diretórios do projeto seguirá a estrutura abaix
 
 ## 3. Stack de Tecnologias
 
-{tabela das tecnologias utiilizadas (Categoria, Tecnologias, Versão/Padrão e Justificativa da Escolha)}  
+| Categoria | Tecnologia | Justificativa da Escolha |
+| :--- | :--- | :--- |
+| **Linguagem (Backend)** | Python | Ecossistema robusto para Machine Learning e desenvolvimento web rápido com Flask. |
+| **Framework (Backend)** | Flask | Leve, flexível e ideal para a criação de APIs, permitindo um desenvolvimento ágil. |
+| **Framework (Frontend)**| React.js | Excelente para criar interfaces de usuário dinâmicas e reativas. |
+| **Banco de Dados** | PostgreSQL ou MySQL  | Bancos de dados relacionais poderosos e confiáveis para armazenar artigos e dados de interação. |
+| **Machine Learning** | Pandas, Scikit-learn  | Bibliotecas padrão da indústria para manipulação de dados e construção de modelos de recomendação. |
+| **Fonte de Dados** | API de Notícias (NewsAPI.org ou NewsAPI.ai)  | Permite coletar artigos de forma estruturada e eficiente. |
+| **Serviço de IA** | API de LLM (ex: OpenAI GPT, Google Gemini)  | Utilizada para funcionalidades avançadas como geração de resumos e agrupamento de notícias. |
+| **Containerização** | Docker  | Garante a paridade entre os ambientes de desenvolvimento e produção, simplificando o deploy. |
 
 
 ## 4. Requisitos não funcionais (RNFS)  
@@ -50,7 +59,7 @@ A organização dos arquivos e diretórios do projeto seguirá a estrutura abaix
 Os Requisitos Não-Funcionais definem os critérios de qualidade do sistema.  
 
 - Desempenho: 
-  - O tempo de resposta médio das requisições da API deve ser inferior a [?tempo?] sob carga normal.
+  - O tempo de resposta da API para exibição de notícias personalizadas deve ser inferior a 300ms, para garantir a fluidez da navegação em tempo real.
   - A aplicação deve suportar [?nº de usuários?] usuários concorrentes sem degradação significativa da performance.  
 
 - Escabilidade:
@@ -65,7 +74,7 @@ Os Requisitos Não-Funcionais definem os critérios de qualidade do sistema.
   - Segurança da API?
 
 - Manutenibilidade: 
-> * O código seguirá os padrões de estilo PEP8 para Python e Prettier/ESLint para React.
+  - O código seguirá os padrões de estilo PEP8 para Python e Prettier/ESLint para React.
   - A lógica de negócio deve ser bem documentada e coberta por testes unitários (cobertura mínima de 75%).
 
 
