@@ -65,6 +65,7 @@ A organização dos arquivos e diretórios do projeto seguirá a estrutura abaix
 ### 2.3. Estrutura da Raiz do Projeto
 
 /newshub
+
     * gitignore             # Arquivos e pastas ignorados pelo controle de versão Git.
     * docker-compose.yml    # Orquestra a inicialização e a rede dos serviços de backend e frontend.
     * LICENSE               # Arquivo de licença do software.
