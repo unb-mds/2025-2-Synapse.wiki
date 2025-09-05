@@ -34,8 +34,9 @@ A escolha por essa abordagem se justifica por ser a maneira mais eficiente de de
 A organização dos arquivos e diretórios do projeto seguirá a estrutura abaixo para garantir consistência e facilitar a localização de código e recursos.
 
 ### 2.1. Estrutura do Backend
+/newshub
 
-* backend
+   * backend
     * app
       * __init__            # Inicializa o diretório 'app' como um pacote Python.
       * main.py             # Arquivo principal da aplicação Flask, contém as rotas e a lógica.
