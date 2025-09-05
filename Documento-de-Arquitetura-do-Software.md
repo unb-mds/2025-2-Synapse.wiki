@@ -38,12 +38,12 @@ A organização dos arquivos e diretórios do projeto seguirá a estrutura abaix
 /newshub
   * backend
     * app
-      * __init__           # Inicializa o diretório 'app' como um pacote Python.
-      * main.py            # Arquivo principal da aplicação Flask, contém as rotas e a lógica.
+      * __init__ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;# Inicializa o diretório 'app' como um pacote Python.
+      * main.py &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;# Arquivo principal da aplicação Flask, contém as rotas e a lógica.
 
-    * .dockerignore        # Especifica os arquivos a serem ignorados na construção da imagem Docker.
-    * dockerfile           # Define os passos para construir a imagem Docker do backend.
-    * requirements.txt     # Lista as dependências Python do projeto.
+    * .dockerignore &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;# Especifica os arquivos a serem ignorados na construção da imagem Docker.
+    * dockerfile &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;# Define os passos para construir a imagem Docker do backend.
+    * requirements.txt &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; # Lista as dependências Python do projeto.
 
 
 ### 2.2 Estrutura do FontEnd  
