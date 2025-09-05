@@ -103,7 +103,10 @@ Os Requisitos Não-Funcionais definem os critérios de qualidade do sistema.
 
 
 ## 5. Contrato da API  
-?  
+
+aguardando escolhas da API
+- **Agente de IA:** API de LLM (ex: OpenAI GPT, Google Gemini)
+- **Fonte de Dados:** API de Notícias (NewsAPI.org ou NewsAPI.ai) 
 
 
 ## 6. Modelo de Dados  
@@ -118,9 +121,9 @@ O modelo de dados define a estrutura e o relacionamento entre as principais enti
 
 ### 6.2 Diagrama Entidade-Relacionamento (DER)  
 
-???  
+Arguando estruturação do projeto...  
 
 
 ## 7. Diagrama de Componentes  
 
-???
+Arguando estruturação do projeto...
