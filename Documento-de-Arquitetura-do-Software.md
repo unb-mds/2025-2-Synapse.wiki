@@ -95,8 +95,7 @@ Os Requisitos Não-Funcionais definem os critérios de qualidade do sistema.
 
 - Segurança:
   - Todas as senhas devem ser armazenadas utilizando um algoritmo(qual?).
-  - ?Comunicação com usuários?
-  - ?Segurança da API?
+  - **Gerenciamento de Segredos:** Configurações sensíveis, como chaves de API, tokens e credenciais de banco de dados, não serão salvas diretamente no código-fonte. Em vez disso, serão armazenadas em um arquivo de ambiente (.env) que fica fora do controle de versão (Git), evitando a exposição acidental de segredos no repositório.
 
 - Manutenibilidade: 
   - O código seguirá os padrões de estilo PEP8 para Python e Prettier/ESLint para React.
