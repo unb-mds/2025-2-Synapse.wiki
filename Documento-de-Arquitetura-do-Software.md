@@ -35,10 +35,11 @@ A organização dos arquivos e diretórios do projeto seguirá a estrutura abaix
 
 ### 2.1. Estrutura do Backend
 
-{estruturas das pastas...}
+?{estruturas das pastas do backend...}?
 
 ### 2.2 Estrutura do FontEnd  
 
+?{estruturas das pastas do frontend...}?
 
 ## 3. Stack de Tecnologias
 
@@ -61,7 +62,7 @@ Os Requisitos Não-Funcionais definem os critérios de qualidade do sistema.
 
 - Desempenho: 
   - O tempo de resposta da API para exibição de notícias personalizadas deve ser inferior a 300ms, para garantir a fluidez da navegação em tempo real.
-  - A aplicação deve suportar [?nº de usuários?] usuários concorrentes sem degradação significativa da performance.  
+  - ?A aplicação deve suportar [?nº de usuários?] usuários concorrentes sem degradação significativa da performance.  ?
 
 - Escabilidade:
   - ?  
@@ -71,8 +72,8 @@ Os Requisitos Não-Funcionais definem os critérios de qualidade do sistema.
 
 - Segurança:
   - Todas as senhas devem ser armazenadas utilizando um algoritmo(qual?).
-  - Comunicação com usuários?
-  - Segurança da API?
+  - ?Comunicação com usuários?
+  - ?Segurança da API?
 
 - Manutenibilidade: 
   - O código seguirá os padrões de estilo PEP8 para Python e Prettier/ESLint para React.
