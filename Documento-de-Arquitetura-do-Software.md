@@ -95,24 +95,9 @@ O modelo de dados define a estrutura e o relacionamento entre as principais enti
 
 ### 6.2 Diagrama Entidade-Relacionamento (DER)  
 
-O diagrama abaixo ilustra o relacionamento entre as entidades do banco de dados.  
-
-[diagrama de Entidade-Relacionamento]  
+???  
 
 
 ## 7. Diagrama de Componentes  
 
-O Diagrama de Componentes descreve como os diferentes módulos do sistema estão organizados e como eles interagem entre si.  
-
-[Diagrama de Componentes]
-
-Este diagrama ilustra uma arquitetura web padrão de 3 camadas para o NewsHub
-
-Web (Frontend): Componente responsável pela interface do usuário, construído em [tecnologia]. Ele se comunica com a API Backend.
-
-API (Backend): Componente que contém a lógica de site.
-
-Banco de Dados: Componente responsável pela persistência dos dados.
-
-Serviço de Autenticação: Um serviço externo ou interno que gerencia a autenticação e autorização dos usuários.
-
+???
