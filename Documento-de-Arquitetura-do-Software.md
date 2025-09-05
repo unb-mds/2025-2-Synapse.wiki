@@ -54,6 +54,7 @@ A organização dos arquivos e diretórios do projeto seguirá a estrutura abaix
 | **Containerização** | Docker  | Garante a paridade entre os ambientes de desenvolvimento e produção, simplificando o deploy. |
 
 
+
 ## 4. Requisitos não funcionais (RNFS)  
 
 Os Requisitos Não-Funcionais definem os critérios de qualidade do sistema.  
