@@ -35,31 +35,32 @@ A organização dos arquivos e diretórios do projeto seguirá a estrutura abaix
 
 ### 2.1. Estrutura do Backend
 
-/newshub
-  * backend
+* backend
     * app
-      * __init__ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;# Inicializa o diretório 'app' como um pacote Python.
-      * main.py &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;# Arquivo principal da aplicação Flask, contém as rotas e a lógica.
+      * __init__            # Inicializa o diretório 'app' como um pacote Python.
+      * main.py             # Arquivo principal da aplicação Flask, contém as rotas e a lógica.
 
-    * .dockerignore &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;# Especifica os arquivos a serem ignorados na construção da imagem Docker.
-    * dockerfile &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;# Define os passos para construir a imagem Docker do backend.
-    * requirements.txt &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; # Lista as dependências Python do projeto.
+
+    * .dockerignore         # Especifica os arquivos a serem ignorados na construção da imagem Docker.
+    * dockerfile            # Define os passos para construir a imagem Docker do backend.
+    * requirements.txt      # Lista as dependências Python do projeto.
 
 
 ### 2.2 Estrutura do FontEnd  
 
 /newshub
-  * frontend
-    * src
-      * main.jsx &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;# Ponto de entrada principal da aplicação React.
 
-    * .dockerignore &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;# Especifica os arquivos a serem ignorados na construção da imagem Docker.
-    * dockerfile &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;# Define os passos para construir a imagem Docker do backend.
-    * entrypoint.sh &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; # Script executado quando o container do frontend é iniciado.
-    * index.html &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;# O arquivo HTML base onde a aplicação React é renderizada.
-    * package-lock.json &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; # Grava a versão exata de cada dependência instalada.
-    * package-lock.json &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;# Grava a versão exata de cada dependência instalada.
-    * package.json &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;# Define as dependências e scripts do projeto (npm/yarn).
+    * frontend
+      * src
+        * main.jsx          # Ponto de entrada principal da aplicação React.
+
+    * .dockerignore         # Especifica os arquivos a serem ignorados na construção da imagem Docker.
+    * dockerfile            # Define os passos para construir a imagem Docker do backend.
+    * entrypoint.sh         # Script executado quando o container do frontend é iniciado.
+    * index.html            # O arquivo HTML base onde a aplicação React é renderizada.
+    * package-lock.json     # Grava a versão exata de cada dependência instalada.
+    * package-lock.json     # Grava a versão exata de cada dependência instalada.
+    * package.json          # Define as dependências e scripts do projeto (npm/yarn).
 
 
 ### 2.3. Estrutura da Raiz do Projeto
