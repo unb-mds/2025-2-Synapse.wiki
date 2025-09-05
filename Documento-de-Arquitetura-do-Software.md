@@ -51,15 +51,15 @@ A organização dos arquivos e diretórios do projeto seguirá a estrutura abaix
 /newshub
   * frontend
     * src
-      * main.jsx            # Ponto de entrada principal da aplicação React.
+      * main.jsx &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;# Ponto de entrada principal da aplicação React.
 
-    * .dockerignore         # Especifica os arquivos a serem ignorados na construção da imagem Docker.
-    * dockerfile            # Define os passos para construir a imagem Docker do backend.
-    * entrypoint.sh         # Script executado quando o container do frontend é iniciado.
-    * index.html            # O arquivo HTML base onde a aplicação React é renderizada.
-    * package-lock.json     # Grava a versão exata de cada dependência instalada.
-    * package-lock.json     # Grava a versão exata de cada dependência instalada.
-    * package.json          # Define as dependências e scripts do projeto (npm/yarn).
+    * .dockerignore &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;# Especifica os arquivos a serem ignorados na construção da imagem Docker.
+    * dockerfile &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;# Define os passos para construir a imagem Docker do backend.
+    * entrypoint.sh &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; # Script executado quando o container do frontend é iniciado.
+    * index.html &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;# O arquivo HTML base onde a aplicação React é renderizada.
+    * package-lock.json &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; # Grava a versão exata de cada dependência instalada.
+    * package-lock.json &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;# Grava a versão exata de cada dependência instalada.
+    * package.json &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;# Define as dependências e scripts do projeto (npm/yarn).
 
 
 ### 2.3. Estrutura da Raiz do Projeto
