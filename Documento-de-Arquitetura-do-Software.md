@@ -35,37 +35,17 @@ A organização dos arquivos e diretórios do projeto seguirá a estrutura abaix
 
 ### 2.1. Estrutura do Backend
 
-backend/
-├── app/
-│ ├── init.py               # Inicializa o diretório 'app' como um pacote Python.
-│ └── main.py               # Arquivo principal da aplicação Flask, contém as rotas e a lógica.
-│
-├── .dockerignore           # Especifica os arquivos a serem ignorados na construção da imagem Docker.
-├── dockerfile              # Define os passos para construir a imagem Docker do backend.
-└── requirements.txt        # Lista as dependências Python do projeto.
+?.
 
 
 ### 2.2 Estrutura do FontEnd  
 
-frontend/
-├── src/
-│ └── main.jsx               # Ponto de entrada principal da aplicação React.
-│
-├── .dockerignore
-├── dockerfile               # Define os passos para construir a imagem Docker do frontend.
-├── entrypoint.sh            # Script executado quando o container do frontend é iniciado.
-├── index.html               # O arquivo HTML base onde a aplicação React é renderizada.
-├── package-lock.json        # Grava a versão exata de cada dependência instalada.
-└── package.json             # Define as dependências e scripts do projeto (npm/yarn). 
+?
 
 
 ### 2.3. Estrutura da Raiz do Projeto
 
-newshub/
-├── .gitignore             # Arquivos e pastas ignorados pelo controle de versão Git.
-├── docker-compose.yml     # Orquestra a inicialização e a rede dos serviços de backend e frontend.
-├── LICENSE                # Arquivo de licença do software.
-└── README.md              # Documentação inicial e instruções sobre o projeto.
+?
 
 ## 3. Stack de Tecnologias
 
