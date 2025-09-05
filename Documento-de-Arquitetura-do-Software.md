@@ -94,13 +94,19 @@ Os Requisitos Não-Funcionais definem os critérios de qualidade do sistema.
 
 - Desempenho: 
   - O tempo de resposta da API para exibição de notícias personalizadas deve ser inferior a 300ms, para garantir a fluidez da navegação em tempo real.
-  - ?A aplicação deve suportar [?nº de usuários?] usuários concorrentes sem degradação significativa da performance.  ?
 
 - Escabilidade:
-  - ?  
+  - A arquitetura em contêineres (Docker) deve permitir a escalabilidade horizontal do backend, adicionando mais instâncias conforme a demanda de usuários aumenta. 
 
 - Disponibildade:  
-  - ?  
+  Entendido. Para um projeto acadêmico, uma meta mais prática e realista faz todo o sentido.
+
+Aqui está a nova versão do tópico, ajustada conforme sua solicitação:
+
+Disponibilidade
+Por se tratar de um projeto acadêmico, nosso principal objetivo de disponibilidade é garantir que a plataforma esteja funcional e acessível diariamente para fins de desenvolvimento, teste e demonstração.
+
+- Meta: O sistema deve estar funcionando todos os dias. Interrupções curtas para atualizações ou manutenções são aceitáveis, desde que a plataforma não permaneça fora do ar por um dia inteiro. 
 
 - Segurança:
   - Todas as senhas devem ser armazenadas utilizando um algoritmo(qual?).
