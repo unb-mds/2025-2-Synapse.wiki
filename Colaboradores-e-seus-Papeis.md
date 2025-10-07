@@ -2,7 +2,7 @@
 
 * **Product Manager / Product Owner:** Gustavo da Costa Cintra
 
-* **Arquitetura/DevOps**: Italo
+* **Arquitetura/DevOps**: Ítalo Alves 
 
 * **Desenvolvimento**: Arthur Parente / Arthur Sismene
 
