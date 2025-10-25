@@ -1,9 +1,9 @@
 # Documentação de Arquitetura do Software: **NewsHub**
-**Versão:** 1.0  
+**Versão:** 1.1  
 
-**Data:** 06/09/2025  
+**Data:** 25/10/2025  
 
-**Autores:** Arthur Parente, Arthur Sismene, Gustavo Cintra, Gustavo S. Rodrigues e Ítalo Alves.  
+**Autores:** Arthur Parente, Arthur Sismene, Diogo Alves, Gustavo Cintra, Gustavo S. Rodrigues e Ítalo Alves.  
 
 ## 1. Visão Geral  
 O objetivo principal deste sistema é ser uma **plataforma de notícias centralizadora e personalizada**, projetada para otimizar o tempo de usuários que precisam acompanhar informações de forma frequente e eficiente, como investidores, estudantes e jornalistas.
@@ -124,6 +124,12 @@ O modelo de dados define a estrutura e o relacionamento entre as principais enti
 Arguando estruturação do projeto...  
 
 
-## 7. Diagrama de Componentes  
+## 7. Diagrama de C4 
+### Nível 01 (context)
+<img width="1219" height="757" alt="Image" src="https://github.com/user-attachments/assets/fa26753d-9d13-4a83-bd10-e56fdc00d533" />
 
-Arguando estruturação do projeto...
+### Nível 02 (container)
+<img width="1310" height="766" alt="Image" src="https://github.com/user-attachments/assets/1275523e-35a1-4421-adee-2611d691af08" />
+
+### Nível 03 (component)
+<img width="1446" height="813" alt="Image" src="https://github.com/user-attachments/assets/532b355e-d543-4859-8ab2-cc24028ee2a9" />
